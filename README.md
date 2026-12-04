@@ -1,12 +1,9 @@
-Team and repository tags
-========================
+puppet-zaqar
+============
 
-[![Team and repository tags](https://governance.openstack.org/tc/badges/puppet-zaqar.svg)](https://governance.openstack.org/tc/reference/tags/index.html)
+![Repository tags](https://governance.openstack.org/tc/badges/puppet-zaqar.svg)
 
 <!-- Change things from this point on -->
-
-zaqar
-=======
 
 #### Table of Contents
 
